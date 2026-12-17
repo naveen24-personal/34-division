@@ -1,0 +1,47 @@
+{
+  "_note": "Seed for the first village. Telugu and Hindi labels are DRAFTS for a native speaker to correct.",
+  "village": {
+    "id": "division34",
+    "slug": "division34",
+    "name": { "te": "34వ డివిజన్", "en": "Division 34", "hi": "डिवीज़न 34" }
+  },
+  "flags": {
+    "notices": true,
+    "media": true,
+    "gps": true
+  },
+  "roles": {
+    "pending": ["notice.read"],
+    "resident": ["notice.read", "complaint.create", "complaint.read.own"],
+    "corporator": ["notice.read", "notice.write", "complaint.read.all", "complaint.move.corporator", "complaint.move.override", "resident.approve", "staff.create", "config.write", "audit.read"],
+    "sachivalayam_member": ["notice.read", "complaint.read.sachivalayam", "complaint.move.sachivalayam"],
+    "solver": ["notice.read", "complaint.read.assigned", "complaint.move.solver"]
+  },
+  "wards": [
+    { "id": "ward_34", "sort": 1, "active": true, "labels": { "te": "34వ డివిజన్", "en": "Division 34", "hi": "डिवीज़न 34" } }
+  ],
+  "categories": [
+    { "id": "street_light", "sort": 1, "active": true, "icon": "lightbulb", "labels": { "te": "వీధి దీపం", "en": "Street light", "hi": "स्ट्रीट लाइट" } },
+    { "id": "drinking_water", "sort": 2, "active": true, "icon": "droplet", "labels": { "te": "తాగునీరు", "en": "Drinking water", "hi": "पीने का पानी" } },
+    { "id": "drainage", "sort": 3, "active": true, "icon": "waves", "labels": { "te": "మురుగు కాలువ", "en": "Drainage", "hi": "नाली" } },
+    { "id": "roads", "sort": 4, "active": true, "icon": "road", "labels": { "te": "రోడ్లు", "en": "Roads", "hi": "सड़कें" } },
+    { "id": "garbage", "sort": 5, "active": true, "icon": "trash", "labels": { "te": "చెత్త", "en": "Garbage", "hi": "कचरा" } },
+    { "id": "other", "sort": 6, "active": true, "icon": "more", "labels": { "te": "ఇతర", "en": "Other", "hi": "अन्य" } }
+  ],
+  "statuses": [
+    { "id": "raised", "sort": 1, "active": true, "labels": { "te": "దాఖలైంది", "en": "Raised", "hi": "दर्ज हुई" } },
+    { "id": "corporator_looked", "sort": 2, "active": true, "labels": { "te": "కార్పొరేటర్ చూశారు", "en": "Corporator looked", "hi": "कॉरपोरेटर ने देखा" } },
+    { "id": "forwarded_to_sachivalayam", "sort": 3, "active": true, "labels": { "te": "సచివాలయానికి పంపబడింది", "en": "Forwarded to Sachivalayam", "hi": "सचिवालय को भेजा गया" } },
+    { "id": "sachivalayam_looked", "sort": 4, "active": true, "labels": { "te": "సచివాలయం సభ్యుడు చూశారు", "en": "Sachivalayam member looked", "hi": "सचिवालय सदस्य ने देखा" } },
+    { "id": "forwarded_to_solver", "sort": 5, "active": true, "labels": { "te": "సంబంధిత పరిష్కారదారునికి పంపబడింది", "en": "Forwarded to the solver", "hi": "संबंधित समाधानकर्ता को भेजा गया" } },
+    { "id": "completed", "sort": 6, "active": true, "labels": { "te": "పూర్తయింది", "en": "Completed", "hi": "पूरा हुआ" } }
+  ],
+  "corporator": { "username": "corporator34", "name": "Corporator, Division 34", "phone": "" },
+  "staff": [
+    { "username": "sachivalayam1", "name": "Sachivalayam Member", "phone": "", "role": "sachivalayam_member", "workLabel": null },
+    { "username": "lights_solver", "name": "Street Light Solver", "phone": "", "role": "solver",
+      "workLabel": { "te": "వీధి దీపాలు", "en": "Street lights", "hi": "स्ट्रीट लाइट" } },
+    { "username": "water_solver", "name": "Water Solver", "phone": "", "role": "solver",
+      "workLabel": { "te": "తాగునీరు", "en": "Drinking water", "hi": "पीने का पानी" } }
+  ]
+}
